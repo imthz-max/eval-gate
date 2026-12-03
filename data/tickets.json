@@ -1,0 +1,152 @@
+[
+  {
+    "id": "T01",
+    "ticket": "I was charged twice for the same order.",
+    "label": "billing"
+  },
+  {
+    "id": "T02",
+    "ticket": "I forgot my password and the reset email never arrived.",
+    "label": "account"
+  },
+  {
+    "id": "T03",
+    "ticket": "The tracking page hasn't updated in four days.",
+    "label": "delivery"
+  },
+  {
+    "id": "T04",
+    "ticket": "Can I get a refund for the item I returned?",
+    "label": "billing"
+  },
+  {
+    "id": "T05",
+    "ticket": "My account was locked after three login attempts.",
+    "label": "account"
+  },
+  {
+    "id": "T06",
+    "ticket": "Can I change the shipping address before the parcel goes out?",
+    "label": "delivery"
+  },
+  {
+    "id": "T07",
+    "ticket": "Please resend the invoice for last month.",
+    "label": "billing"
+  },
+  {
+    "id": "T08",
+    "ticket": "I want to change the email address on my profile.",
+    "label": "account"
+  },
+  {
+    "id": "T09",
+    "ticket": "The box was marked delivered but I never received it.",
+    "label": "delivery"
+  },
+  {
+    "id": "T10",
+    "ticket": "My card payment was declined but the amount was debited.",
+    "label": "billing"
+  },
+  {
+    "id": "T11",
+    "ticket": "The sign-in screen keeps looping after I enter my details.",
+    "label": "account"
+  },
+  {
+    "id": "T12",
+    "ticket": "My parcel arrived damaged and the contents were broken.",
+    "label": "delivery"
+  },
+  {
+    "id": "T13",
+    "ticket": "Why is there an extra fee on my receipt?",
+    "label": "billing"
+  },
+  {
+    "id": "T14",
+    "ticket": "I no longer have access to the phone linked to my account.",
+    "label": "account"
+  },
+  {
+    "id": "T15",
+    "ticket": "I received the wrong item in the shipment.",
+    "label": "delivery"
+  },
+  {
+    "id": "T16",
+    "ticket": "The subscription renewed even though I cancelled it.",
+    "label": "billing"
+  },
+  {
+    "id": "T17",
+    "ticket": "The verification code expires before I can enter it.",
+    "label": "account"
+  },
+  {
+    "id": "T18",
+    "ticket": "When should I expect the courier to arrive?",
+    "label": "delivery"
+  },
+  {
+    "id": "T19",
+    "ticket": "Where can I download a receipt for my purchase?",
+    "label": "billing"
+  },
+  {
+    "id": "T20",
+    "ticket": "I want to delete my account and remove my profile.",
+    "label": "account"
+  },
+  {
+    "id": "T21",
+    "ticket": "The package is being held at a pickup point I cannot reach.",
+    "label": "delivery"
+  },
+  {
+    "id": "T22",
+    "ticket": "My discount wasn't applied when I paid.",
+    "label": "billing"
+  },
+  {
+    "id": "T23",
+    "ticket": "How do I add another teammate to my account?",
+    "label": "account"
+  },
+  {
+    "id": "T24",
+    "ticket": "Can you resend the parcel that the carrier lost?",
+    "label": "delivery"
+  },
+  {
+    "id": "T25",
+    "ticket": "I need the billing address corrected on an invoice.",
+    "label": "billing"
+  },
+  {
+    "id": "T26",
+    "ticket": "I can log in on mobile but not on the web.",
+    "label": "account"
+  },
+  {
+    "id": "T27",
+    "ticket": "I paid for next-day shipping and the parcel still isn't here.",
+    "label": "delivery"
+  },
+  {
+    "id": "T28",
+    "ticket": "The payment went through but my balance hasn't updated.",
+    "label": "billing"
+  },
+  {
+    "id": "T29",
+    "ticket": "My new password works but I can't reach the member portal.",
+    "label": "account"
+  },
+  {
+    "id": "T30",
+    "ticket": "I updated my profile last week, but the package went to my old address.",
+    "label": "delivery"
+  }
+]
